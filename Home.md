@@ -25,17 +25,12 @@ In order to create a ROM that has also been randomised by the universal pokemon 
 # Features
 
 The code in this repository is capable of:
-* a basic randomisation of Route 29
 * replacing the majority of tiles on Routes with water or grass
+* randomising map blocks to other blocks with the same collision values
+* randomising music pointers
+* randomising sfx pointers
+* randomising warps
 
-# Development Goals
+# Current Development Goals
 
-## Immediate
-
-* Document and organise existing features
-* Reduce the accessibility barrier
-* Create a coded version of a currently Excel-based music pointer randomiser
-
-## Long-term
-
-* Accept either disassemblies or built ROMs
+1. Make the code command line-friendly (so recompiling is not required to access different features)
