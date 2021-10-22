@@ -2,7 +2,7 @@ Welcome to the pkc-mms-rando wiki!
 
 It's pretty rough around here at the moment. Check articles in the sidebar for various disorganised tips.
 
-Article ideas:
+Immediate Article ideas:
 * Quick start
 * Making a ROM from start to finish
 * Java Development Kit
@@ -10,6 +10,7 @@ Article ideas:
 * Running pkc-mms-rando (jars)
 * Assembling a ROM
 
+Later ideas:
 * Changing the code
 * Eclipse
 * Importing pkc-mms-rando
