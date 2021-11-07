@@ -1,19 +1,22 @@
-Version 0.0.2 requires the following to be run:
+pkc-mms-rando version 0.0.2 requires:
 
-* Java version 15 or above
-* A pret/pokecrystal style disassembly
+* [Java](https://github.com/TheG-Meister/pkc-mms-rando/wiki/Java), versions 15 or above
+* A [pret/pokecrystal style disassembly](https://github.com/TheG-Meister/pkc-mms-rando/wiki/Disassemblies)
 
-First steps:
+# Downloading a release
 
-* Download the release
-* It is advised to move it to somewhere near your disassembly
-* In the folder containing the .jar, hold Shift and press right click in windows explorer
+Go to the [v0.0.2 release page](https://github.com/TheG-Meister/pkc-mms-rando/releases/tag/v0.0.2) and download `pkcmmsrando-0.0.2.jar`.
+
+# Opening a PowerShell window
+
+* In the folder containing the .jar, hold Shift and press right click in Windows Explorer
 * Select "Open PowerShell window here"
 
-Next, we're ready to run the program.
+# Writing a command
 
-* If you have java version 15+ installed on your system, you can simply start the command with `java -jar`
-* Otherwise, start your command with a path to a java version 15+ executable, eg. `C:\"Program Files"\openjdk-15.0.2\bin\java -jar`
+* If you have java **installed**, type `java`
+* Otherwise, start your command with a path to a java version 15+ executable, eg. `C:\"Program Files"\openjdk-15.0.2\bin\java`
+*
 * Next, type the name of the .jar file, eg. `pkcmmsrando-0.0.2.jar`
 * Next, insert the path to the disassembly, eg. `"E:\grant\documents\.my-stuff\Pokecrystal\pokecrystal-speedchoice-7.2"`
 * Next, type a path to an output folder, eg. `output\`
