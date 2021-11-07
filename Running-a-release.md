@@ -3,6 +3,8 @@ Version 0.0.2 requires the following to be run:
 * Java version 15 or above
 * A pret/pokecrystal style disassembly
 
+First steps:
+
 * Download the release
 * It is advised to move it to somewhere near your disassembly
 * In the folder containing the .jar, hold Shift and press right click in windows explorer
