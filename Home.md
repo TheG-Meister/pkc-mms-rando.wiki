@@ -6,8 +6,6 @@ Immediate Article ideas:
 * Quick start
 * Making a ROM from start to finish
 * Java Development Kit
-* Pokecrystal Disassemblies
-* Running pkc-mms-rando (jars)
 * Assembling a ROM
 
 Later ideas:
