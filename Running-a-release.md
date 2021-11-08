@@ -28,6 +28,10 @@ Hit enter to run your command. A successful run will output nothing on the comma
 
 Example commands:
 
-`C:\"Program Files"\openjdk-15.0.2\bin\java -jar pkcmaprando-0.0.1-SNAPSHOT.jar "E:\grant\documents\.my-stuff\Pokecrystal\pokecrystal-speedchoice-7.2" "E:\grant\documents\.my-stuff\Pokecrystal\pkc-mms-rando\patches\21-10-15-test-3" true false true`
+```powershell
+C:\"Program Files"\openjdk-15.0.2\bin\java -jar pkcmaprando-0.0.1-SNAPSHOT.jar "E:\grant\documents\.my-stuff\Pokecrystal\pokecrystal-speedchoice-7.2" "E:\grant\documents\.my-stuff\Pokecrystal\pkc-mms-rando\patches\21-10-15-test-3" true false true
+```
 
-`java -jar pkcmmsrando-0.0.2.jar pokecrystal\ output\ false false true`
+```powershell
+java -jar pkcmmsrando-0.0.2.jar pokecrystal\ output\ false false true
+```
