@@ -1,7 +1,5 @@
 Welcome to the pkc-mms-rando wiki!
 
-It's pretty rough around here at the moment. Check articles in the sidebar for various disorganised tips.
-
 # Randomising a ROM
 
 Randomising a ROM with pkc-mms-rando is not a straightforward task, and requires a good level of technical competency. For example, to turn output files into a ROM, you need to be able to [install and build a Pokemon Crystal Disassembly](https://github.com/pret/pokecrystal/blob/master/INSTALL.md). This is a fantastic starting point if you-re tech savvy and want to give the tool a go.
