@@ -1,6 +1,6 @@
 A disassembly is the result of reverse engineering a compiled computer program back into human-readable code. Disassemblies exist for Pokemon Crystal, and are a fantastic tool for glitch hunting, modding and preservation.
 
-As of now, pkc-mms-rando cannot randomise Pokemon Crystal ROMs. Instead, pkc-mms-rando is designed to randomise Pokemon Crystal disassemblies. More specifically, pret/pokecrystal-style disassemblies. In this article we will discuss the disassemblies 
+As of now, pkc-mms-rando cannot randomise Pokemon Crystal ROMs. Instead, pkc-mms-rando is designed to randomise Pokemon Crystal disassemblies. More specifically, pret/pokecrystal-style disassemblies. In this article we will discuss the disassemblies v0.0.2 is verified to work with, and the disassembly branches that pkc-mms-rando is intended to support.
 
 # Verified disassemblies
 
