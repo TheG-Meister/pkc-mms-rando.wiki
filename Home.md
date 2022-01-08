@@ -11,7 +11,7 @@ All instructions are intended for Windows 10 users.
 1. Download a [disassembly](https://github.com/TheG-Meister/pkc-mms-rando/wiki/Disassemblies)
 2. Download [Java version 15+](https://github.com/TheG-Meister/pkc-mms-rando/wiki/Java)
 3. Download a [pkc-mms-rando release](https://github.com/TheG-Meister/pkc-mms-rando/releases)
-4. [Run the release](https://github.com/TheG-Meister/pkc-mms-rando/wiki/Running-a-release)
+4. [Run the release](https://github.com/TheG-Meister/pkc-mms-rando/wiki/Run-v0.0.2)
 5. Replace files in the disassembly with those created by pkc-mms-rando
 6. Make the disassembly into a ROM
 
