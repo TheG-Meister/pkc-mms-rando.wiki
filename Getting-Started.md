@@ -49,13 +49,15 @@ Commands default to operation within your working directory. Here are some helpf
 * `rm file.txt` will remove a file called `file.txt` in your working directory. **WARNING** - there is no Recycle Bin in Ubuntu. Once you remove a file, it is gone forever!
 * `mkdir folder` will make a directory called `folder` in your working directory
 
-## Final Setup
+## Ubuntu Setup
 
 * Once Ubuntu has finished installing, follow the setup instructions by providing a Username and Password
   * The password prompt won't display what you are typing on screen, but it is listening
   * Keep your password safe, as resetting it could be complicated!
 * Type `sudo apt-get update` and type in your password. This will update `apt-get`, the program which installs other programs!
 * Finally, type `sudo apt-get upgrade` and type in your password to finish the update process. This will allow the installation of all additional dependencies
+
+Now you have a functional instance of Ubuntu, you'll need to follow all the steps below to install the rest of the dependencies within it and run pkc-mms-rando.
 
 # Ubuntu
 
@@ -89,7 +91,7 @@ Next, we'll make a directory and download some extra necessary files.
 * Change the working directory of Ubuntu to the extracted folder.
   * If you need to get to the Documents folder in Windows, type `cd /mnt/c/Users/user/Documents/`, replacing user with your username
   * To get to the Desktop folder, type `cd /mnt/c/Users/user/Desktop`, replacing user with your username
-  * You'll know you're in the right place if you type `ls` and see the pkc-mms-rando jar listed as a file.
+  * You'll know you're in the right place if you type `ls` and see the pkc-mms-rando jar, `README.md`, `LICENCE.txt` and at least one `.sh` script listed.
 * Clone a pokecrystal disassembly into this folder. Disassemblies verified to work with the version you are using can be found in the project's `README.md`, or on the [home page](https://github.com/TheG-Meister/pkc-mms-rando) of pkc-mms-rando for the latest version. All of these come with their own download instructions!
 * Rename the folder you just downloaded to `input`
 * Run `git clone https://github.com/rednex/rgbds -b v0.5.2 --depth=1`
