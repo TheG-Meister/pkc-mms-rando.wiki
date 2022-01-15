@@ -1,6 +1,4 @@
-This article is still in progress! Check back later.
-
-A detailed guide on how to set up pkc-mms-rando! Follow this guide through from top to bottom
+A detailed guide on how to set up pkc-mms-rando! Follow this guide through from top to bottom to setup the program and start making randomisers.
 
 # Windows 10 & 11 - Windows Subsystem for Linux (WSL)
 
