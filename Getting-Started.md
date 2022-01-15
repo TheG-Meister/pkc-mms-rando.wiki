@@ -87,17 +87,22 @@ sudo apt-get install make gcc git bison pkg-config libpng-dev openjdk-17-jre-hea
 
 Next, we'll make a directory and download some extra necessary files.
 
-* Create a folder on your system
-* Change the working directory of Ubuntu to the folder you just made
+* Download a [pkc-mms-rando release](https://github.com/TheG-Meister/pkc-mms-rando/releases) - the latest release will contain the most features. Select the zip file to download (not the source code!) and extract it somewhere on your file system.
+* Change the working directory of Ubuntu to the extracted folder.
   * If you need to get to the Documents folder in Windows, type `cd /mnt/c/Users/user/Documents/`, replacing user with your username
   * To get to the Desktop folder, type `cd /mnt/c/Users/user/Desktop`, replacing user with your username
-* 
+  * You'll know you're in the right place if you type `ls` and see the pkc-mms-rando jar listed as a file.
+* Clone a pokecrystal disassembly into this folder. Disassemblies verified to work with the version you are using can be found in the project's `README.md`, or on the [home page](https://github.com/TheG-Meister/pkc-mms-rando) of pkc-mms-rando for the latest version. All of these come with their own download instructions!
+* Rename the folder you just downloaded to `input`
+* Run `git clone https://github.com/rednex/rgbds -b v0.5.2 --depth=1`
+* Run `sudo make install -C rgbds`
 
-1. If on Windows 10 or 11, install [Windows Subsystem for Linux]
-1. Install prerequisites `make`, `gcc`, `git`, `bison`, `pkg-config`, `libpng-dev` and `openjdk-17-jre-headless`
-2. `git clone https://github.com/rednex/rgbds -b v0.5.2 --depth=1`
-3. `sudo make install -C rgbds`
-5. Clone a disassembly and rename the directory to `input/`
-6. Place `pkc-mms-rando-0.1.1.jar` and `run.sh` in the same directory as `input/`
-7. `bash run.sh` adding options for randomisers, such as `--warps` or `--music-pointers`
-8. Wait a few minutes for a file ending in `.gbc` to appear
+## Running pkc-mms-rando
+
+The final step is running the randomiser!
+
+* Change the working directory of your command line to your pkc-mms-rando folder
+* Type `bash run.sh` and append any randomiser arguments, such as `--warps` or `--music-pointers`. You can get a list of all command line options by typing `java -jar pkc-mms-rando*.jar -h`, but bear in mind that `-d` and `-D` are already provided when running the program using `run.sh`
+* Wait a few minutes while the program runs. When it is done, you should see a `.gbc` file appear in the pkc-mms-rando folder
+
+Congrats! Test your ROM to make sure the randomiser worked - sometimes it spits out an error before running, and subsequently just creates a vanilla ROM. The next time you want to make another randomiser, just follow the steps in this section.
