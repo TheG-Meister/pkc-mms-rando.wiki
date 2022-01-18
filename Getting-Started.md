@@ -8,7 +8,7 @@ Full setup instructions for WSL can be found [here](https://docs.microsoft.com/e
 
 * If on Windows 10, update your PC. The following WSL install process is possible on all Windows 11 versions, but only more recent versions of Windows 10
 * Right click the Start button, and select `Command Prompt (Admin)` or `Windows PowerShell (Admin)`
-* In the window, type `wsl --install`
+* In the window, type `wsl --install` and press Enter
 * Once the install process has finished, restart your computer
 * Upon logging in, a window named `Ubuntu` should appear and continue installing
 * This sometimes hits an error with code `0x80070003` or `0x80370102`. If this happens, you may need to enable CPU virtualisation in your computers BIOS settings. You'll have to figure out how to do this for your machine, but the option is often found under CPU settings. Once you have done this, restart your computer again and launch Ubuntu from the Start Menu.
